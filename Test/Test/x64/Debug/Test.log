@@ -1,0 +1,7 @@
+﻿  Human.cpp
+  Main.cpp
+  Topic.cpp
+  Validate.cpp
+  Создание кода...
+C:\Users\User\source\repos\Test\Validate.cpp(11,1): warning C4715: validate::corretcAlpha: значение возвращается не при всех путях выполнения
+  Test.vcxproj -> C:\Users\User\source\repos\Test\x64\Debug\Test.exe
